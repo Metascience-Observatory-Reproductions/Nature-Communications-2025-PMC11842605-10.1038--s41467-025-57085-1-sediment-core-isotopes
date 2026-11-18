@@ -11,6 +11,10 @@
 
 Zhou C, Liu M, Mason RP, Assavapanuvat P, Zhang NH, Bianchi TS, Zhang Q, Li X, Sun R, Chen J, Wang X, Raymond PA. "Warming-induced retreat of West Antarctic glaciers weakened carbon sequestration ability but increased mercury enrichment". *Nature Communications* 16, article 1831 (2025). DOI: [10.1038/s41467-025-57085-1](https://doi.org/10.1038/s41467-025-57085-1). Europe PMC: [PMC11842605](https://europepmc.org/article/PMC/PMC11842605).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table or Dataset
 
 Supplementary Data 2 (`41467_2025_57085_MOESM4_ESM.xlsx`, one sheet, 403 data rows) lists, for 20 sediment cores (E1-E8 in the Ross Embayment, O1-O12 in the open ocean) and depth intervals: TOC%, TN%, TOC/TN, δ13Corg and δ15N. It is transcribed in `PMC11842605-sediment-core-isotopes.csv` (one extra column, `SheetRow`, is the Excel row).
@@ -186,7 +190,3 @@ cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
 **Funding stated** (Acknowledgements). "This study was funded by the National Natural Science Foundation of China (Grant Nos. 42476127 and 41821005) and supported by the High-Performance Computing Platform of Peking University. M.L. was also supported by the Fundamental Research Funds for the Central Universities (Grant No. 7100604309) and Laboratory for Earth Surface Processes, Ministry of Education, Peking University. Q.Z. also acknowledges the funding from the China Postdoctoral Science Foundation (2022M720005) and the Beijing Natural Science Foundation (Grant No. 8244068). C.Z. also acknowledges support from Peking University-BHP Carbon and Climate Wei-Ming PhD Scholars (Grant No. WM202409)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
